@@ -1,0 +1,12 @@
+Row 2: phone normalized '+91 98300-11223' -> '9830011223'
+Row 4: invalid phone flagged -> '12345'
+Row 5: phone normalized '+919876543210' -> '9876543210'
+Row 6: phone normalized '098300 44556' -> '9830044556'
+Row 2: date formatted '2026/01/05' -> '2026-01-05'
+Row 3: date formatted '05-01-2026' -> '2026-05-01'
+Row 4: invalid date flagged -> '2026-13-40'
+Row 5: date formatted '12/02/2026' -> '2026-12-02'
+Row 6: date formatted 'Feb 3 2026' -> '2026-02-03'
+Row 5: missing email
+Row 5: missing city
+Summary: removed 1 duplicate row(s); final rows=4
